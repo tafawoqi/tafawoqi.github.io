@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khaledmh77788-droid.github.io/tafawoqi-app/sitemap.xml
